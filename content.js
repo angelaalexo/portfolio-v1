@@ -1,6 +1,6 @@
 // Edit your words and pictures here.
 const CONTENT = {
-  badge: { photo: "assets/me.jpg", name: "Angela Aleksovska", year: "", occupation: "Software developer" },
+  badge: { photo: "assets/me.jpg", name: "Angela Aleksovska", year: "2026", occupation: "Software developer" },
   roles: ["software engineer", "3D artist", "creative soul"],
 
   projects: [
